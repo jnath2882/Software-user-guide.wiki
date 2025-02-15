@@ -1,6 +1,5 @@
-# QuickFit Mobile App
-
-## User Guide
+<h1 align="center">QuickFit Mobile App <br>
+User Guide</h1>
 
 ### Table of Contents
 
